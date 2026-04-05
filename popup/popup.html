@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { width: 300px; padding: 15px; font-family: 'Segoe UI', sans-serif; background: #1e1e1e; color: #fff; }
+    input { width: 100%; padding: 10px; margin: 5px 0 15px 0; background: #2d2d2d; border: 1px solid #444; color: #fff; box-sizing: border-box; border-radius: 4px; }
+    button { width: 100%; padding: 10px; background: #0078d4; color: white; border: none; cursor: pointer; font-weight: bold; border-radius: 4px; transition: 0.2s; }
+    button:hover { background: #005a9e; }
+    .status { margin-top: 10px; font-size: 0.9em; color: #aaa; text-align: center; }
+    label { font-size: 0.85em; color: #ccc; margin-top: 10px; display: block; }
+    .secondary-btn { background: #444; margin-top: 8px; font-size: 0.8em; padding: 6px; }
+    .secondary-btn:hover { background: #555; }
+  </style>
+</head>
+<body>
+  <h3 style='margin-top:0'>🌊 TorrentHelper</h3>
+  <label>Jellyfin Server URL</label>
+  <input type="text" id="url" placeholder="http://192.168.x.x:8096">
+
+  <label>API Key</label>
+  <input type="password" id="apiKey" placeholder="Your Jellyfin API Token">
+
+  <button id="saveBtn">💾 Zapisz i sprawdź</button>
+  <button id="clearCacheBtn" class="secondary-btn">🧹 Wyczyść pamięć podręczną</button>
+  <div id="status" class="status"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
